@@ -86,7 +86,6 @@ python main.py
 📌 Requirements
 
 * Python 3.x
-* Internet Connection
 * Google OAuth Credentials
 * OpenWeatherMap API Key
 
